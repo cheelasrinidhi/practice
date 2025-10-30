@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Calculator</title>
+</head>
+<body>
+  <h1>Simple Calculator</h1>
+  <input id="num1" type="number" placeholder="Enter first number">
+  <input id="num2" type="number" placeholder="Enter second number">
+  <button id="addBtn">Add</button>
+  <p>Result: <span id="result"></span></p>
+
+  <script>
+    document.getElementById('addBtn').addEventListener('click', function() {
+      const num1 = parseFloat(document.getElementById('num1').value);
+      const num2 = parseFloat(document.getElementById('num2').value);
+      document.getElementById('result').textContent = num1 + num2;
+    });
+  </script>
+</body>
+</html>
